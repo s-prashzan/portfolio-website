@@ -34,3 +34,220 @@
     }
 
 }
+
+
+@media (max-width: 1024px) {
+
+    .nav-container {
+        padding-block: 18px;
+        min-height: 70px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+
+        background: transparent;
+        border: none;
+        padding: 8px;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 25px;
+        height: 3px;
+
+        background: var(--text-color);
+        border-radius: 3px;
+        transition: 0.3s ease;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 16px 24px;
+        background: var(--bg-color);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+    display: block;
+    padding: 9px 0;
+    font-size: 15px;
+}
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+.nav-links li:not(:last-child) {
+    border-bottom: 1px solid #ffffff0f;
+}
+
+
+/* Hero Responsive Design */
+
+@media (max-width: 1200px) {
+
+    
+
+    .hero-image {
+        width: 320px;
+        height: 320px;
+    }
+
+    .profile-ring {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero-role {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 60px 0 80px;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse;
+        gap: 40px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: 60px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-glow {
+        width: 500px;
+        height: 500px;
+
+        top: -100px;
+        right: auto;
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 40px 0 60px;
+    }
+
+    .hero-title {
+        font-size: 44px;
+    }
+
+    .hero-greeting {
+        font-size: 16px;
+    }
+
+    .hero-role {
+        font-size: 16px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 240px;
+        height: 240px;
+    }
+
+    .profile-ring {
+        width: 230px;
+        height: 230px;
+        padding: 8px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 1200px) {
+
+    .first-name {
+        font-size: clamp(44px, 8vw, 100px);
+    }
+
+    .last-name {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .first-name {
+        font-size: 80px;
+    }
+
+    .last-name {
+        font-size: 36px;
+    }
+
+    .hero-role {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .first-name {
+        font-size: clamp(44px, 15vw, 65px);
+        letter-spacing: -2px;
+    }
+
+    .last-name {
+        font-size: 30px;
+    }
+
+    .hero-greeting {
+        font-size: 18px;
+    }
+
+    .hero-role {
+        font-size: 16px;
+    }
+}

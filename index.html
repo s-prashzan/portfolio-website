@@ -1,8 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
@@ -26,31 +26,104 @@
 
     <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-    <header id="navbar"></header>
+    <header id="navbar" class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                Prashzan<span>.</span>
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </nav>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav-links"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
 
     <main>
-        <section id="home" class="section">
-    <div class="container">
 
-        <h1 class="section-title">
-            Prashzan Sivatharan
-        </h1>
+        <section id="home" class="hero">
 
-        <p>My Portfolio Website</p>
+            <div class="container hero-container">
 
-        <a href="#projects" class="btn btn-primary">
-            View Projects
-        </a>
+                <div class="hero-content">
 
-        <a href="assets/documents/cv.pdf"
-           class="btn btn-outline" download>
-            Download CV
-        </a>
+                   <p class="hero-greeting">
+    Hello, I'm
+</p>
 
+<h1 class="hero-title">
+    <span class="first-name">Prashzan</span>
+    <span class="last-name">Sivatharan</span>
+</h1>
+
+<h2 class="hero-role">
+    IT Undergraduate &amp; Developer
+</h2>
+
+                    <p class="hero-description">
+                        Passionate about software development,
+                        technology and creating innovative
+                        digital solutions. I enjoy learning
+                        new technologies and building
+                        meaningful applications.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="assets/documents/cv.pdf"
+                           class="btn btn-primary"
+                           download>
+                            Download CV
+                        </a>
+
+                        <a href="#contact"
+                           class="btn btn-outline">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+    <div class="profile-ring">
+        <div class="profile-placeholder">
+            Your Photo
+        </div>
     </div>
-</section>
+</div>
+            </div>
+
+        </section>
 
         <section id="about"></section>
 
@@ -65,6 +138,7 @@
         <section id="certifications"></section>
 
         <section id="contact"></section>
+
     </main>
 
     <footer id="footer"></footer>
