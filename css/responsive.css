@@ -299,3 +299,53 @@
         font-size: 14px;
     }
 }
+
+
+
+/* Education Responsive Design */
+
+@media (max-width: 1024px) {
+
+    .education-grid {
+        gap: 20px;
+    }
+
+    .education-degree {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .education-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .education-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .education-card {
+        padding: 20px;
+    }
+
+    .education-degree {
+        font-size: 18px;
+    }
+
+    .education-institution {
+        font-size: 15px;
+    }
+
+    .education-details {
+        font-size: 14px;
+    }
+
+    .education-year {
+        font-size: 12px;
+    }
+}

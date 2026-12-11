@@ -175,7 +175,7 @@ section[id] {
     scroll-margin-top: 100px;
 }
 
-main section:not(.hero):not(.about) {
+main section:not(.hero):not(.about):not(.education) {
     min-height: 100vh;
 }
 
@@ -427,6 +427,61 @@ main section:not(.hero):not(.about) {
 
 .objective-card p {
     font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--muted-text);
+}
+
+
+
+/* Education Section */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+.education-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+
+    padding: 28px;
+}
+
+
+.education-year {
+    display: inline-block;
+
+    background: #ec489924;
+    color: var(--secondary-color);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    padding: 4px 14px;
+    border-radius: 50px;
+}
+
+
+.education-degree {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+.education-institution {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.education-details {
+    font-size: 15px;
     font-weight: 400;
     line-height: 1.5;
     color: var(--muted-text);
