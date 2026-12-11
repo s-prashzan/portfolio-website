@@ -1,0 +1,36 @@
+@media (max-width: 1024px) {
+
+    :root {
+        --section-padding: 70px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    :root {
+        --section-padding: 50px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 12px 24px;
+    }
+
+}
