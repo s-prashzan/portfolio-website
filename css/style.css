@@ -175,7 +175,7 @@ section[id] {
     scroll-margin-top: 100px;
 }
 
-main section:not(.hero):not(.about):not(.education) {
+main section:not(.hero):not(.about):not(.education):not(.skills) {
     min-height: 100vh;
 }
 
@@ -485,4 +485,66 @@ main section:not(.hero):not(.about):not(.education) {
     font-weight: 400;
     line-height: 1.5;
     color: var(--muted-text);
+}
+
+
+
+/* Technical Skills Section */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+
+    padding: 26px 24px;
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+
+
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+}
+
+.skill-badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 6px 16px;
+
+    background: #8b5cf61f;
+    border: 1px solid #8b5cf680;
+    border-radius: 50px;
+
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    transition: 0.3s ease;
+}
+
+
+.skill-badge:hover {
+    background: #8b5cf640;
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
 }
