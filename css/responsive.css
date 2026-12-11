@@ -251,3 +251,51 @@
         font-size: 16px;
     }
 }
+
+
+
+
+
+/* About Me Responsive Design */
+
+@media (max-width: 1024px) {
+
+    .about-grid {
+        gap: 32px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .objective-card {
+        padding: 24px;
+    }
+
+    .objective-card h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .objective-card {
+        padding: 20px;
+    }
+
+    .objective-card p {
+        font-size: 14px;
+    }
+}
