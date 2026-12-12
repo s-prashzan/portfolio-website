@@ -175,7 +175,7 @@ section[id] {
     scroll-margin-top: 100px;
 }
 
-main section:not(.hero):not(.about):not(.education):not(.skills) {
+main section:not(.hero):not(.about):not(.education):not(.skills):not(.projects):not(.experience) {
     min-height: 100vh;
 }
 
@@ -684,3 +684,76 @@ main section:not(.hero):not(.about):not(.education):not(.skills) {
 .project-links {
     margin-top: auto;
 }
+
+
+/* Experience & Activities Section */
+
+.experience .section-title {
+    margin-bottom: 32px;
+}
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.experience-item {
+    display: grid;
+    grid-template-columns: 178px minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+}
+
+
+
+.experience-date {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding-top: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+.timeline-dot {
+    display: block;
+
+    width: 14px;
+    height: 14px;
+
+    background: var(--secondary-color);
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+
+
+.experience-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 24px 28px;
+    min-width: 0;
+}
+
+.experience-card h3 {
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+.experience-card p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--muted-text);
+}
+
+

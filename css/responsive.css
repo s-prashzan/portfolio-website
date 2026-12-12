@@ -427,3 +427,65 @@
     }
 }
 
+
+/* Experience Responsive Design */
+
+@media (max-width: 1024px) {
+
+    .experience-item {
+        grid-template-columns: 150px minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .experience-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .experience-date {
+        padding-top: 0;
+    }
+
+    .experience-list {
+        gap: 24px;
+    }
+
+    .experience-card h3 {
+        font-size: 18px;
+    }
+
+    .experience-list::before {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .experience-card {
+        padding: 20px;
+    }
+
+    .experience-card h3 {
+        font-size: 17px;
+    }
+
+    .experience-card p {
+        font-size: 14px;
+    }
+
+    .experience-date {
+        font-size: 14px;
+    }
+
+    .timeline-dot {
+        width: 10px;
+        height: 10px;
+    }
+}
