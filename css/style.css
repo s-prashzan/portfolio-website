@@ -548,3 +548,139 @@ main section:not(.hero):not(.about):not(.education):not(.skills) {
     border-color: var(--primary-color);
     transform: translateY(-2px);
 }
+
+
+
+/* Featured Projects Section */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+
+    padding: 0;
+    overflow: hidden;
+}
+
+
+
+.project-image {
+    width: 100%;
+    height: 210px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.project-image span {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    opacity: 0.85;
+}
+
+.project-one {
+    background: linear-gradient(
+        to right,
+        #8b5cf6,
+        #ec4899
+    );
+}
+
+.project-two {
+    background: linear-gradient(
+        to right,
+        #06b6d4,
+        #8b5cf6
+    );
+}
+
+.project-three {
+    background: linear-gradient(
+        to right,
+        #ec4899,
+        #f59e0b
+    );
+}
+
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 24px;
+    width: 100%;
+}
+
+.project-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+.project-technologies {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--secondary-color);
+}
+
+.project-description {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--muted-text);
+}
+
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding-top: 8px;
+}
+
+.project-links .btn {
+    padding: 8px 20px;
+    font-size: 16px;
+}
+
+.project-links .btn[aria-disabled="true"] {
+    cursor: default;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.projects-grid {
+    align-items: stretch;
+}
+
+.project-content {
+    flex: 1;
+}
+
+.project-links {
+    margin-top: auto;
+}
