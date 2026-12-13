@@ -489,3 +489,108 @@
         height: 10px;
     }
 }
+
+
+/* Certifications Responsive Design */
+
+@media (max-width: 1024px) {
+
+    .certifications-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .certification-card {
+        padding: 20px;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .certification-card {
+        padding: 18px;
+        gap: 14px;
+    }
+
+    .cert-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+        font-size: 22px;
+    }
+
+    .cert-content h3 {
+        font-size: 16px;
+    }
+
+    .cert-content p {
+        font-size: 13px;
+    }
+}
+
+
+/* Contact Responsive Design */
+
+@media (max-width: 1200px) {
+
+    .contact-grid {
+        gap: 40px;
+    }
+
+    .contact-heading {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-form {
+        padding: 28px;
+    }
+
+    .contact-heading {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-heading {
+        font-size: 28px;
+    }
+
+    .contact-description {
+        font-size: 15px;
+    }
+
+    .contact-item {
+        padding: 14px 16px;
+        gap: 10px;
+    }
+
+    .contact-label,
+    .contact-value {
+        font-size: 13px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 14px;
+        padding: 12px 14px;
+    }
+}
